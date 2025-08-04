@@ -183,7 +183,7 @@ const Projects = () => {
           {/* View More Projects */}
           <motion.div variants={itemVariants} className="text-center mt-12">
             <motion.a
-              href="https://github.com/sankalpdev"
+              href="https://github.com/sankalp3153"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary inline-flex items-center space-x-2"
